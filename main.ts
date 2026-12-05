@@ -1,3 +1,4 @@
+// Revision note: entry output unchanged.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entryText =
